@@ -9,7 +9,6 @@ from sklearn.metrics import ConfusionMatrixDisplay, classification_report
 from sklearn.model_selection import GridSearchCV, train_test_split
 from sklearn.naive_bayes import MultinomialNB
 from sklearn.pipeline import Pipeline
-
 from model.preprocess import clean_text
 grid = [
     {"clf": [MultinomialNB()], "clf__alpha": [0.05, 0.1, 0.5, 1.0],
