@@ -2,7 +2,7 @@ from pathlib import Path
 
 import joblib
 
-from .preprocess import clean_text
+from preprocess import clean_text
 
 MODEL_PATH = Path(__file__).parent / "spam_model.pkl"
 _model = None
